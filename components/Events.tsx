@@ -1,20 +1,9 @@
 const events = [
   {
-    tag: "🔥 Live Now",
-    title: "HTL Knowledge Quest",
-    meta: "📅 21 Mar – 19 Apr 2026  ·  💻 Online  ·  👤 Individual",
-    desc: "HTL's first official quiz competition! Test your knowledge, logical thinking & problem-solving through MCQs, Rapid Fire, Audio-Visual, Logical, Technical & GK rounds. 15 questions · 20 mins · Hosted on Unstop.",
-    color: "bg-[#ff3c6e] text-white",
-    featured: true,
-    badge: "28 Days Left",
-    link: "https://unstop.com/quiz/htl-knowledge-quest-kanpur-institute-of-technology-kit-kanpur-1635749",
-    cta: "Register on Unstop →",
-  },
-  {
     tag: "Coming Soon",
-    title: "HTL Hackathon 2.0",
-    meta: "📅 TBA 2026  ·  💻 Online + In-person",
-    desc: "The second edition of our flagship hackathon. 48 hours, real problems, real solutions. Stay tuned for dates and registration.",
+    title: "Speaker Session",
+    meta: "📅 TBA 2026  ·  💻 Online",
+    desc: "Learn from industry experts and experienced developers. Deep dive into tech trends, career advice, and real-world insights.",
     color: "bg-[#ffe135]",
     featured: false,
     badge: null,

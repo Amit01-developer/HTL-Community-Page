@@ -3,7 +3,7 @@ import Hero from "@/components/Hero";
 import Marquee from "@/components/Marquee";
 import SocialProof from "@/components/SocialProof";
 import About from "@/components/About";
-import Tracks from "@/components/Tracks";
+import LiveEvents from "@/components/LiveEvents";
 import Events from "@/components/Events";
 import PastEvents from "@/components/PastEvents";
 import Speakers from "@/components/Speakers";
@@ -24,7 +24,7 @@ export default function Home() {
       <Marquee />
       <SocialProof />
       <About />
-      <Tracks />
+      <LiveEvents />
       <Events />
       <PastEvents />
       <Testimonials />

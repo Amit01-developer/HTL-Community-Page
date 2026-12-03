@@ -1,5 +1,32 @@
 const pastEvents = [
   {
+    id: "htl-knowledge-quest",
+    edition: "HTL #2",
+    title: "HTL Knowledge Quest",
+    date: "21 Mar – 19 Apr 2026",
+    type: "Online Quiz",
+    tagline: "HTL's first official quiz competition — MCQs, Rapid Fire, Audio-Visual, Logical, Technical & GK rounds.",
+    color: "bg-[#ff3c6e]",
+    stats: [
+      { label: "Questions", value: "15" },
+      { label: "Duration", value: "20 mins" },
+      { label: "Rounds", value: "6" },
+      { label: "Platform", value: "Unstop" },
+    ],
+    winners: [
+      { place: "🥇", label: "1st Place", team: "Vishesh Mishra", leader: "Vellore Institute of Technology (VIT-AP), Andhra Pradesh" },
+      { place: "🥈", label: "2nd Place", team: "Krishna Barua", leader: "Graphic Era Hill University (GEHU), Dehradun Campus" },
+      { place: "🥉", label: "3rd Place", team: "Bhumika Nayal", leader: "Graphic Era Hill University (GEHU), Bhimtal" },
+    ],
+    topTeams: [],
+    tracks: ["MCQs", "Rapid Fire", "Audio-Visual", "Logical", "Technical", "GK"],
+    timeline: [
+      { date: "21 Mar 2026", event: "Quiz Goes Live on Unstop" },
+      { date: "19 Apr 2026", event: "Quiz Closes" },
+    ],
+    link: "https://unstop.com/quiz/htl-knowledge-quest-kanpur-institute-of-technology-kit-kanpur-1635749",
+  },
+  {
     id: "htl-v1",
     edition: "HTL #1",
     title: "HACKtoLEARN Hackathon",
@@ -77,18 +104,22 @@ export default function PastEvents() {
               {/* Winners */}
               <div className="p-8">
                 <p className="font-[family-name:var(--font-display)] font-extrabold text-white text-lg mb-5">🏆 Winners</p>
-                <div className="flex flex-col gap-3">
-                  {ev.winners.map((w) => (
-                    <div key={w.team} className="flex items-center gap-4 bg-white/5 rounded-xl px-4 py-3">
-                      <span className="text-2xl">{w.place}</span>
-                      <div>
-                        <p className="font-bold text-white text-sm">{w.team}</p>
-                        <p className="text-white/40 text-xs">Leader: {w.leader}</p>
+                {ev.winners.length > 0 ? (
+                  <div className="flex flex-col gap-3">
+                    {ev.winners.map((w) => (
+                      <div key={w.team} className="flex items-center gap-4 bg-white/5 rounded-xl px-4 py-3">
+                        <span className="text-2xl">{w.place}</span>
+                        <div>
+                          <p className="font-bold text-white text-sm">{w.team}</p>
+                          <p className="text-white/40 text-xs">Leader: {w.leader}</p>
+                        </div>
+                        <span className="ml-auto text-xs text-white/30 font-semibold">{w.label}</span>
                       </div>
-                      <span className="ml-auto text-xs text-white/30 font-semibold">{w.label}</span>
-                    </div>
-                  ))}
-                </div>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-white/30 text-sm">Results to be announced.</p>
+                )}
               </div>
 
               {/* Timeline */}
@@ -113,11 +144,15 @@ export default function PastEvents() {
             <div className="border-t-2 border-white/10 p-8 flex flex-col md:flex-row gap-8">
               <div className="flex-1">
                 <p className="text-white/40 text-xs font-bold uppercase tracking-widest mb-3">Top Teams</p>
-                <div className="flex flex-wrap gap-2">
-                  {ev.topTeams.map((t) => (
-                    <span key={t} className="bg-white/5 border border-white/10 text-white/70 text-xs font-semibold px-3 py-1.5 rounded-full">{t}</span>
-                  ))}
-                </div>
+                {ev.topTeams.length > 0 ? (
+                  <div className="flex flex-wrap gap-2">
+                    {ev.topTeams.map((t) => (
+                      <span key={t} className="bg-white/5 border border-white/10 text-white/70 text-xs font-semibold px-3 py-1.5 rounded-full">{t}</span>
+                    ))}
+                  </div>
+                ) : (
+                  <p className="text-white/30 text-sm">Individual participation — no teams.</p>
+                )}
               </div>
               <div className="flex-1">
                 <p className="text-white/40 text-xs font-bold uppercase tracking-widest mb-3">Tracks</p>

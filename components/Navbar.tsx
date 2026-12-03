@@ -21,7 +21,7 @@ export default function Navbar() {
       </Link>
 
       <div className="hidden md:flex items-center gap-6">
-        {["#about", "#events", "#team", "#faq"].map((href, i) => (
+        {["#about", "#live-events", "#team", "#faq"].map((href, i) => (
           <a key={href} href={href} className="font-semibold text-sm hover:text-[#ff3c6e] transition-colors">
             {["About", "Events", "Team", "FAQ"][i]}
           </a>
@@ -36,7 +36,7 @@ export default function Navbar() {
       {open && (
         <div className="absolute top-full left-0 right-0 bg-[#f5f0e8] border-b-2 border-black flex flex-col gap-4 p-6 md:hidden">
           {["About", "Events", "Team", "FAQ"].map((l, i) => (
-            <a key={l} href={["#about","#events","#team","#faq"][i]} onClick={() => setOpen(false)} className="font-bold text-lg">{l}</a>
+            <a key={l} href={["#about","#live-events","#team","#faq"][i]} onClick={() => setOpen(false)} className="font-bold text-lg">{l}</a>
           ))}
           <a href="#join" onClick={() => setOpen(false)} className="bg-black text-white font-bold px-5 py-3 rounded-full text-center">Join Community 🚀</a>
         </div>
