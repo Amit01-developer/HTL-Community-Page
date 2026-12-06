@@ -9,6 +9,16 @@ const liveEvents = [
     link: "https://unstop.com/p/brain-battle-hacktolearn-1841418",
     cta: "Register on Unstop →",
   },
+  {
+    tag: "🔴 Live Now",
+    title: "Zero 2 Hire",
+    meta: "💻 Online  ·  👤 Individual",
+    desc: "Land your first tech job — HTL's career-focused event packed with resume tips, mock interviews, and direct hiring opportunities. Hosted on Unstop.",
+    color: "bg-[#7c3aed] text-white",
+    badge: "Open Now",
+    link: "https://unstop.com/p/zero-2-hire-hacktolearn-1846448",
+    cta: "Register on Unstop →",
+  },
 ];
 
 export default function LiveEvents() {
