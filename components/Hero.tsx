@@ -46,8 +46,8 @@ export default function Hero() {
         </p>
 
         <div className="flex gap-4 flex-wrap justify-center">
-          <a href="#join" className="bg-black text-white font-extrabold text-base px-8 py-4 rounded-full border-2 border-black hover:bg-[#ff3c6e] transition-colors">
-            Join the Community 🚀
+          <a href="https://chat.whatsapp.com/FHiSsC0hseP94qmtMTGb2D" target="_blank" rel="noopener noreferrer" className="bg-black text-white font-extrabold text-base px-8 py-4 rounded-full border-2 border-black hover:bg-[#ff3c6e] transition-colors">
+            Join Community 🚀
           </a>
           <a href="#about" className="bg-[#ffe135] text-black font-extrabold text-base px-8 py-4 rounded-full border-2 border-black hover:bg-[#ffd000] transition-colors">
             Learn More ↓
